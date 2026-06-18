@@ -16,7 +16,9 @@ This training will be hands-on; come ready to code alongside the instructor. Det
 
 The hands on portion is located in the python1_2026_workshop.ipynb jupyter notebook file.  This file can be viewed in github or your preferred jupyter notebook environment. [colab.research.google.com](https://colab.research.google.com) is utilized in the class.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CWML/Python1/blob/main/python1_2026_workshop.ipynb) 
+Open the full-code notebook (for instructors / reference): [![Open Full Code In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CWML/Python1/blob/main/python1_2026_workshop.ipynb)
+
+Open the no-code notebook (for students to code along in class): [![Open No Code In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CWML/Python1/blob/main/python1_2026_workshop_no_code.ipynb)
 
 ### Acknowledgemments
 
